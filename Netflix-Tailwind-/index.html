@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix Landing Clone</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="h-screen overflow-hidden bg-black text-white">
+
+  
+  <section class="relative h-screen bg-cover bg-center" style="background-image: url('images/netflixbg.jpg');">
+    
+    
+    <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+
+    
+    <div class="relative z-10 flex justify-between items-center text-center px-8 py-6">
+      
+      <div class="text-4xl font-bold text-red-600">NETFLIX</div>
+
+      
+      <div class="flex gap-4">
+        <button class="border border-gray-400 px-4 py-1 text-sm bg-black bg-opacity-50">English</button>
+        <button class="bg-red-600 px-4 py-1 text-sm font-semibold rounded">Sign In</button>
+      </div>
+    </div>
+
+    
+    <div class="relative z-10 flex flex-col items-center justify-center text-center h-full px-4">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Unlimited movies, TV shows, and more.</h1>
+      <p class="text-xl md:text-2xl mb-4">Watch anywhere. Cancel anytime.</p>
+      <p class="text-lg md:text-xl mb-6 font-medium">Ready to watch? Enter your email to create or restart your membership.</p>
+
+      
+      <form class="w-full max-w-xl flex flex-col sm:flex-row items-center gap-4">
+        <input
+          type="email"
+          placeholder="Email address"
+          class="w-full sm:flex-1 px-4 py-3 rounded text-black"/>
+        <button
+          type="submit"
+          class="bg-red-600 hover:bg-red-700 text-white font-bold px-6 py-3 rounded">
+          Get started
+        </button>
+      </form>
+    </div>
+  </section>
+
+</body>
+</html>
+
